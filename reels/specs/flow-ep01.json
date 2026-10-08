@@ -1,0 +1,13 @@
+{
+  "clip": "clip1.mp4",
+  "crop": [0, 0, 680, 1208],
+  "captions": [
+    {"t0": 0.0,  "t1": 2.65, "text": "Sir, where's your [[vaccine card]]?", "pos": "top"},
+    {"t0": 2.65, "t1": 4.9,  "text": "My human keeps it somewhere safe.", "pos": "top"},
+    {"t0": 4.9,  "t1": 6.5,  "text": "Nobody knows [[where]].", "pos": "top"}
+  ],
+  "tag": "Every vaccine, one place · petcareapp.org",
+  "tag_secs": 1.5,
+  "tag_pos": "top",
+  "loudness": -20
+}
